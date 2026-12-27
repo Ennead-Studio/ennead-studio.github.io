@@ -1,0 +1,106 @@
+@font-face{font-family:Montserrat;src:url(/fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--nuit:#0a2141;--or:#c29d4c;--creme:#f3ead7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nuit);color:var(--nuit);font:500 17px/1.6 Montserrat,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2{font-weight:800;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,4.5vw,58px)}
+h2{font-size:clamp(32px,4vw,52px)}
+p{text-wrap:pretty}
+.saut{position:absolute;left:-999px}.saut:focus{left:16px;top:16px;z-index:9;background:#fff;color:var(--nuit);padding:12px 18px}
+.bande{padding:clamp(56px,7vw,104px) max(5vw,20px)}
+.dedans{max-width:1200px;margin:0 auto}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,88px);align-items:center}
+
+/* Entrée */
+.entree{position:relative;overflow:hidden;color:var(--creme);background:radial-gradient(ellipse at 70% 55%,#12305d,var(--nuit) 70%)}
+.ciel{position:absolute;inset:0;width:100%;height:100%}
+.barre{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:8px 32px;padding:20px max(5vw,20px,(100% - 1200px)/2)}
+.barre a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}
+.barre a:hover{text-decoration:underline}
+.marque{display:flex;align-items:center;gap:12px;margin-right:auto}
+.marque b{font-weight:800;letter-spacing:.02em}.marque span{color:var(--or);font-weight:600}
+.accueil{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(16px,3vw,48px) max(5vw,20px,(100% - 1200px)/2) clamp(64px,8vw,120px)}
+.accueil p{margin:24px 0 32px;font-size:clamp(17px,1.5vw,20px);max-width:34em;color:#dcd8d0}
+.accueil img{width:100%}
+
+.boutons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.bouton{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:99px;border:2px solid currentColor;font-weight:700;font-size:16px;text-decoration:none}
+.bouton.plein{background:var(--fond,var(--or));color:var(--encre,var(--nuit));border-color:var(--fond,var(--or))}
+.bouton:hover{text-decoration:underline}
+
+/* Studio */
+.studio{background:var(--creme)}
+.dieux{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.dieux div{border-top:2px solid var(--or);padding:14px 0 26px}
+.dieux dt{font-weight:800;font-size:clamp(22px,2.2vw,30px);line-height:1.15}
+.dieux dd{font-size:16px}
+.studio .duo{align-items:start}
+.studio p{margin-top:20px;max-width:34em}
+
+/* Créations */
+.crea p{margin-top:18px;max-width:33em}
+.crea .etat{margin:0 0 18px;display:inline-block;font-weight:700;font-size:15px;line-height:1.3;padding:7px 14px;border-radius:99px;background:var(--fond);color:var(--encre)}
+.crea .dieu{font-weight:700}
+.crea .infos{font-size:15px;font-weight:600}
+.hapicook{background:#fcd43a;color:#2b1a35;--fond:#2b1a35;--encre:#fff;padding-bottom:0;overflow:hidden}
+.hapicook .texte{padding-bottom:clamp(40px,7vw,104px)}
+.tels{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:clamp(12px,2vw,28px);height:clamp(360px,36vw,490px)}
+.tels .tel{width:44%;max-width:262px;border:7px solid #2b1a35;border-bottom:0;border-radius:30px 30px 0 0;align-self:flex-start;box-shadow:0 0 0 1px #0002}
+.tels .tel+.tel{margin-top:72px}
+.tels .hapi{position:absolute;left:-7%;bottom:-14px;width:36%;max-width:230px}
+.tot{background:#4a2114;color:#fbecd2;--fond:#f0b54a;--encre:#3a180d;padding:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.tot>img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.tot .texte{padding:clamp(48px,7vw,112px) max(5vw,20px) clamp(48px,7vw,112px) clamp(20px,5vw,72px);align-self:center}
+.md{background:#fff;color:#17173a;--fond:#4f46e5;--encre:#fff}
+.passage{border-radius:14px;overflow:hidden;border:1px solid #c9c9dc;box-shadow:0 18px 44px #17173a26}
+.passage pre{margin:0;padding:20px 22px;background:#17173a;color:#e4e3ff;font:500 14px/1.6 ui-monospace,Consolas,monospace;overflow-x:auto}
+.passage h3{font-size:14px;font-weight:700;padding:9px 22px;background:#ecebfb}
+.passage h3+svg{background:#fff;width:100%;height:auto;padding:14px 10px}
+.horus{background:#123c4a;color:#e9f3ee;--fond:#e9f3ee;--encre:#123c4a}
+.horus svg{width:100%;max-width:460px;margin:0 auto}
+
+/* Engagements, vie privée, contact */
+.creme{background:var(--creme)}
+.engagements{margin-top:40px}
+.engagements div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:4px 40px;padding:20px 0;border-top:1px solid #0a214140}
+.engagements dt{font-weight:800;font-size:22px;line-height:1.3}
+.prive{background:#fff}
+.prive p{margin-top:18px;max-width:38em}
+.contact{background:var(--or)}
+.contact p{margin:18px 0 0;max-width:36em}
+.contact .mail{display:inline-block;margin-top:24px;font-weight:800;font-size:clamp(20px,3.4vw,40px);overflow-wrap:anywhere}
+footer{color:var(--creme);padding:40px max(5vw,20px);font-size:15px}
+footer .dedans{display:flex;flex-wrap:wrap;gap:12px 28px}
+footer a{padding:6px 0}
+footer p{flex-basis:100%;color:#c9c8c6}
+
+/* Pages de texte */
+.page .entree{background:var(--nuit)}
+.page h1{font-size:clamp(32px,4.4vw,52px)}
+.titre{position:relative;padding:24px max(5vw,20px) 64px}
+.texte-long{background:#fff}
+.texte-long .dedans>*{max-width:44em}
+.texte-long h2{font-size:26px;margin:44px 0 10px}.texte-long h2:first-child{margin-top:0}
+.texte-long h3{font-size:18px;margin:22px 0 4px}
+.texte-long p{margin-bottom:12px}
+
+@media(max-width:860px){
+ .duo,.accueil,.tot{grid-template-columns:minmax(0,1fr)}
+ .accueil img{width:min(100%,400px);justify-self:center;grid-row:1}
+ .tels .hapi{left:0}
+ .tot>img{aspect-ratio:3/2;min-height:0}
+ .tot .texte{padding-inline:max(5vw,20px)}
+}
+@media(max-width:560px){
+ .barre{gap:0 20px}.marque{flex-basis:100%}
+ .accueil img{width:72%}
+ .dieux{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .engagements div{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
